@@ -12,7 +12,7 @@ Sitio institucional de una entidad civil sin fines de lucro (Zárate, Buenos Air
 
 - `src/pages/index.astro` — página única; compone las secciones
 - `src/layouts/Layout.astro` — `<head>`, fuentes, CSS global y script
-- `src/components/` — una sección por componente (`Nav`, `Hero`, `Nosotros`, `QueHacemos`, `Espacios`, `Redes`, `Footer`; desactivados: `Servicios`, `Asociate`)
+- `src/components/` — una sección por componente (`Nav`, `Hero`, `Nosotros`, `QueHacemos`, `Espacios`, `Redes`, `Footer`; desactivados: `Servicios`, `Asociate`). `Flotantes` (WhatsApp y volver arriba) lo pone `Layout.astro`
 - `src/data/contacto.js` — WhatsApp (número con código de país, ej. `5493487123456`), email, dirección, horario y teléfono. Mientras sean `null` no se muestra nada; al completarlos aparecen solas las filas en Redes, el botón flotante de WhatsApp, los datos del footer y los datos estructurados.
 - `src/data/espacios.js` — lista de espacios (nombre, logo, descripción, enlace); logos en `public/espacios/`. La descripción y la flecha de la fila aparecen solo si hay dato.
 - `src/styles/global.css` — todos los estilos y variables `--color-*` en `:root`
@@ -54,7 +54,7 @@ Nunca commitear `dist/` en `main`. Para publicar: push a `main` y esperar la Act
 
 ## Identidad de git
 
-Los commits del repo usan `colombyago <colomboyago0@gmail.com>`. Si git no tiene identidad configurada, pasarla con `git -c user.name=... -c user.email=...` solo para ese commit.
+Los commits del repo usan `colombyago <colomboyago0@gmail.com>`. La PC de Yago tiene otra identidad global (`colomyago`), así que hay que pasarla en cada commit: `git -c user.name=colombyago -c user.email=colomboyago0@gmail.com commit ...`.
 
 ## Pendiente
 
@@ -112,4 +112,4 @@ Familia de marcas propias, distintas al logo del Centro (no copian su engranaje)
 - Nuevos colores: agregarlos como variable, no en la regla.
 - El rojo es solo del logo: nunca usarlo en fondos, botones ni enlaces.
 - Una sola acción en color de acento por pantalla; el resto en tinta, grafito o papel.
-- Verificar siempre en móvil (768 px) y con el menú abierto.
+- Verificar siempre en celular (390 px), en el corte de 768 px y con el menú abierto.
